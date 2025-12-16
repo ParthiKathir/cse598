@@ -1,0 +1,6 @@
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WcfClientConsole\bin\Debug\WcfClientConsole.exe.config
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WcfClientConsole\bin\Debug\WcfClientConsole.exe
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WcfClientConsole\bin\Debug\WcfClientConsole.pdb
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WcfClientConsole\obj\Debug\WcfClientConsole.csproj.CoreCompileInputs.cache
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WcfClientConsole\obj\Debug\WcfClientConsole.exe
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WcfClientConsole\obj\Debug\WcfClientConsole.pdb

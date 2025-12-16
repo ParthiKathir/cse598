@@ -1,0 +1,10 @@
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\obj\Debug\WindowsFormsClient.Form1.resources
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\obj\Debug\WindowsFormsClient.Properties.Resources.resources
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\obj\Debug\WindowsFormsClient.csproj.GenerateResource.cache
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\obj\Debug\WindowsFormsClient.csproj.CoreCompileInputs.cache
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\bin\Debug\WindowsFormsClient.exe.config
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\bin\Debug\WindowsFormsClient.exe
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\bin\Debug\WindowsFormsClient.pdb
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\obj\Debug\WindowsFormsClient.exe
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\obj\Debug\WindowsFormsClient.pdb
+C:\Personal\ASU\CSE 446-598\Assignments\Assignment 1\WcfServiceConsole\WindowsFormsClient\obj\Debug\WindowsFormsClient.csprojAssemblyReference.cache
